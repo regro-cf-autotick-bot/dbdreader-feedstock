@@ -5,7 +5,7 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/d/dbdreader/dbdreader-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/d/dbdreader/dbdreader-{{ version }}.tar.gz
   sha256: 3b5a42601d8ce78f60f8a1497e4ffeef41f1d1b9260998b2f3c6df577b9ab3d5
 
 build:
@@ -14,7 +14,7 @@ build:
     - dbdrename = dbdreader.scripts:dbdrename
     - cac_gen = dbdreader.scripts:cac_gen
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
-  number: 0
+  number: 1
 
 requirements:
   build:
